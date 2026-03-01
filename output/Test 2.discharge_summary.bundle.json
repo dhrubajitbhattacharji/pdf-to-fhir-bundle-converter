@@ -1,0 +1,101 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "anonymous",
+        "name": [
+          {
+            "text": "anonymous",
+            "given": [
+              "anonymous"
+            ]
+          }
+        ],
+        "gender": "unknown"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Composition",
+        "id": "634443b1-d76a-40ea-a64e-5fca7d08bcb8",
+        "status": "final",
+        "type": {
+          "text": "Discharge Summary"
+        },
+        "subject": {
+          "reference": "Patient/anonymous"
+        },
+        "date": "2026-03-01",
+        "author": [
+          {
+            "reference": "Practitioner/dafd3074-9abb-445c-8537-493c64208865"
+          }
+        ],
+        "title": "Discharge Summary",
+        "section": [
+          {
+            "title": "FINAL DIAGNOSIS",
+            "text": {
+              "status": "generated",
+              "div": "FULLTERM/38WKS/VACCUM ASSISTED VAGINAL DELIVERY/CIAB/3300GM/CLEAR LIQUOR/AGA"
+            }
+          },
+          {
+            "title": "INVESTIGATION DETAILS",
+            "text": {
+              "status": "generated",
+              "div": "Requisition Date Test Name Parameter Name Result Ref Range & Unit\n03-Apr-2023 19:45 BLOOD GROUPING\nABO and RhD\nBlood Group B -\nNote Refer Reports* -\nRH Type Positive -"
+            }
+          },
+          {
+            "title": "TREATMENT GIVEN",
+            "text": {
+              "status": "generated",
+              "div": "1. DROP PARACETAMOL 100MG/ML 15ML; Single; OD; (20-Dec-2024 to 24-Dec-2024).\n\nDISCHARGE BY : anonymous\nDISCHARGE REMARKS :\nFOLLOW UP ON : 28-Apr-2025\nFOLLOW UP CONSULTANT / FACULTY : anonymous\nFOLLOW UP ADVICE : 1.KEEP BABY WARM (बच्चे को गर्म रखें)\n2.EXCLUSIVE BREAST FEEDING & INDUCED BURPING AFTER EACH FEED TILL 6 MONTHS (6 महीने तक प्रत्येक फीड के बाद विशेष स्तनपान और\nप्रेरित बर्पिग)\n3.DROP VITAMIN D3 (1ML=400U) 1ML OD TILL 2 YEARS OF AGE\n4.IMMUNIZATION AS PER UIP SCHEDULE यूआईपी शेड्यूल के अनुसार टीकाकरण\n5.ATTEND HOSPITAL URGENTLY IF LETHARGY, POOR FEEDING, RAPID OR DIFFICULT BREATHING, FEVER OR FEELS COLD on TOUCH, ABOMINAL DISTENSION, RECURRENT VOMITING, DECREASED URINATION, LOOKS YELLOW, IRRITABLE ABNORMAL MOVEMENT OR SOS तत्काल अस्पताल जाएं यदि बच्चा सुस्ती है, खिलाने में कमी, तेजी से या मुश्किल सांस लेना, बुखार या स्पर्श पर ठंडा महसूस होता है, पेट में तनाव, उल्टी, पेशाब में कमी, पीले रंग का लग रहा है, चिड़चिड़ा, असामान्य गतिविधि\n6.ATTEND ENT OPD FOR FOLLOW UP OF OEA/BERA AT 3 AND 6 MONTHS OF LIFE\n7.PEDIATRIC OPD REVIEW  next  Tuesday and Friday .\n\nPEDIATRIC OPD  REVIEW AFTER 3 DAYS with NBS report and to follow up for growth.\nCONTACT NO. 0771-2577379"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "Test-2.pdf",
+        "status": "current",
+        "subject": {
+          "reference": "Patient/anonymous"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "application/pdf",
+              "title": "Test 2.pdf",
+              "url": "urn:uuid:Test-2.pdf"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Practitioner",
+        "id": "dafd3074-9abb-445c-8537-493c64208865",
+        "name": [
+          {
+            "text": "anonymous"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Organization",
+        "id": "602-603--Sector-62--Noida---201307--Uttar-Pradesh",
+        "name": "C-DAC Centre for Development of Advanced Computing"
+      }
+    }
+  ]
+}

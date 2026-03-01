@@ -1,0 +1,1057 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "7abb912a-3861-48d8-9646-3f9bcbc44e6c",
+        "name": [
+          {
+            "text": "anonymous",
+            "given": [
+              "anonymous"
+            ]
+          }
+        ],
+        "gender": "female"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DiagnosticReport",
+        "id": "5a1ff302-d161-405f-935f-32647d2f9a89",
+        "status": "final",
+        "code": {
+          "text": "Diagnostic Report"
+        },
+        "subject": {
+          "reference": "Patient/7abb912a-3861-48d8-9646-3f9bcbc44e6c"
+        },
+        "result": [
+          {
+            "reference": "Observation/d4b47f15-ace8-4698-bb73-98fee3320996"
+          },
+          {
+            "reference": "Observation/ccf782ba-2756-46d2-8e03-34bec608bc9f"
+          },
+          {
+            "reference": "Observation/d7aa98e5-a4bb-4ab1-be58-d5701a4368ec"
+          },
+          {
+            "reference": "Observation/90155dbe-e67c-4f94-9cd5-8bf1a400280b"
+          },
+          {
+            "reference": "Observation/4cc6b216-68c4-4bc7-b992-b236eb2f6e4d"
+          },
+          {
+            "reference": "Observation/5ae3c026-84fd-4618-ace4-1a4a31dbc058"
+          },
+          {
+            "reference": "Observation/210addbd-7af9-452e-8aa1-5fd8ef63581b"
+          },
+          {
+            "reference": "Observation/4b5977e8-3c0a-4ce6-a75a-e6a2f70aeeab"
+          },
+          {
+            "reference": "Observation/37ef073c-710a-4789-9846-59f792204e0b"
+          },
+          {
+            "reference": "Observation/265e8982-ae79-4085-b804-e7ec25c966c0"
+          },
+          {
+            "reference": "Observation/4ae7dc3e-f370-4404-9f64-40eef67f2621"
+          },
+          {
+            "reference": "Observation/cca3c932-fd5d-4a25-8579-14adab874949"
+          }
+        ],
+        "conclusion": "Inflammatory smear with Shift in flora suggestive of bacterial vaginosis."
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "Test-2.pdf",
+        "status": "current",
+        "subject": {
+          "reference": "Patient/7abb912a-3861-48d8-9646-3f9bcbc44e6c"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "application/pdf",
+              "title": "Test 2.pdf",
+              "url": "urn:uuid:Test-2.pdf"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "d4b47f15-ace8-4698-bb73-98fee3320996",
+        "status": "final",
+        "code": {
+          "text": "Age/Sex"
+        },
+        "subject": {
+          "reference": "Patient/7abb912a-3861-48d8-9646-3f9bcbc44e6c"
+        },
+        "valueString": "25 Yr/F"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "ccf782ba-2756-46d2-8e03-34bec608bc9f",
+        "status": "final",
+        "code": {
+          "text": "Sample Type"
+        },
+        "subject": {
+          "reference": "Patient/7abb912a-3861-48d8-9646-3f9bcbc44e6c"
+        },
+        "valueString": "Lbc"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "d7aa98e5-a4bb-4ab1-be58-d5701a4368ec",
+        "status": "final",
+        "code": {
+          "text": "Collection Date"
+        },
+        "subject": {
+          "reference": "Patient/7abb912a-3861-48d8-9646-3f9bcbc44e6c"
+        },
+        "valueString": "19-Jan-2023 15:10"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "90155dbe-e67c-4f94-9cd5-8bf1a400280b",
+        "status": "final",
+        "code": {
+          "text": "Acceptance Date"
+        },
+        "subject": {
+          "reference": "Patient/7abb912a-3861-48d8-9646-3f9bcbc44e6c"
+        },
+        "valueString": "19-Jan-2023 16:13"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "4cc6b216-68c4-4bc7-b992-b236eb2f6e4d",
+        "status": "final",
+        "code": {
+          "text": "Reporting Date"
+        },
+        "subject": {
+          "reference": "Patient/7abb912a-3861-48d8-9646-3f9bcbc44e6c"
+        },
+        "valueString": "24-Jan-2023 13:05"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "5ae3c026-84fd-4618-ace4-1a4a31dbc058",
+        "status": "final",
+        "code": {
+          "text": "Lab No."
+        },
+        "subject": {
+          "reference": "Patient/7abb912a-3861-48d8-9646-3f9bcbc44e6c"
+        },
+        "valueString": "23LB0275"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "210addbd-7af9-452e-8aa1-5fd8ef63581b",
+        "status": "final",
+        "code": {
+          "text": "Patient Type"
+        },
+        "subject": {
+          "reference": "Patient/7abb912a-3861-48d8-9646-3f9bcbc44e6c"
+        },
+        "valueString": "OPD"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "4b5977e8-3c0a-4ce6-a75a-e6a2f70aeeab",
+        "status": "final",
+        "code": {
+          "text": "Referred Doctor"
+        },
+        "subject": {
+          "reference": "Patient/7abb912a-3861-48d8-9646-3f9bcbc44e6c"
+        }
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "37ef073c-710a-4789-9846-59f792204e0b",
+        "status": "final",
+        "code": {
+          "text": "ABHA NO"
+        },
+        "subject": {
+          "reference": "Patient/7abb912a-3861-48d8-9646-3f9bcbc44e6c"
+        },
+        "valueString": "-"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "265e8982-ae79-4085-b804-e7ec25c966c0",
+        "status": "final",
+        "code": {
+          "text": "ABHA ADDRESS"
+        },
+        "subject": {
+          "reference": "Patient/7abb912a-3861-48d8-9646-3f9bcbc44e6c"
+        },
+        "valueString": "-"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "4ae7dc3e-f370-4404-9f64-40eef67f2621",
+        "status": "final",
+        "code": {
+          "text": "CR No"
+        },
+        "subject": {
+          "reference": "Patient/7abb912a-3861-48d8-9646-3f9bcbc44e6c"
+        },
+        "valueString": "-"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "cca3c932-fd5d-4a25-8579-14adab874949",
+        "status": "final",
+        "code": {
+          "text": "Sample No."
+        },
+        "subject": {
+          "reference": "Patient/7abb912a-3861-48d8-9646-3f9bcbc44e6c"
+        },
+        "valueString": "-"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Practitioner",
+        "id": "b0fe6100-4e67-4982-939c-b5153c7055f5",
+        "name": [
+          {
+            "text": "anonymous"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Organization",
+        "id": "a5581a6e-3a31-45f5-9396-6b5a92412ece",
+        "name": "C-DAC Centre for Development of Advanced Computing"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "76fa0208-310a-4700-8c01-38bd520cf72e",
+        "name": [
+          {
+            "text": "anonymous",
+            "given": [
+              "anonymous"
+            ]
+          }
+        ],
+        "gender": "unknown"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DiagnosticReport",
+        "id": "23FN0081",
+        "status": "final",
+        "code": {
+          "text": "Diagnostic Report"
+        },
+        "subject": {
+          "reference": "Patient/76fa0208-310a-4700-8c01-38bd520cf72e"
+        },
+        "result": [
+          {
+            "reference": "Observation/1"
+          },
+          {
+            "reference": "Observation/2"
+          },
+          {
+            "reference": "Observation/3"
+          },
+          {
+            "reference": "Observation/4"
+          },
+          {
+            "reference": "Observation/5"
+          },
+          {
+            "reference": "Observation/6"
+          },
+          {
+            "reference": "Observation/7"
+          },
+          {
+            "reference": "Observation/8"
+          },
+          {
+            "reference": "Observation/9"
+          }
+        ],
+        "conclusion": "Epidermal Inclusion Cyst."
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "Test-2.pdf",
+        "status": "current",
+        "subject": {
+          "reference": "Patient/76fa0208-310a-4700-8c01-38bd520cf72e"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "application/pdf",
+              "title": "Test 2.pdf",
+              "url": "urn:uuid:Test-2.pdf"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "1",
+        "status": "final",
+        "code": {
+          "text": "Sample Type"
+        },
+        "subject": {
+          "reference": "Patient/76fa0208-310a-4700-8c01-38bd520cf72e"
+        },
+        "valueString": "Fnac"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "2",
+        "status": "final",
+        "code": {
+          "text": "Age/Sex"
+        },
+        "subject": {
+          "reference": "Patient/76fa0208-310a-4700-8c01-38bd520cf72e"
+        },
+        "valueString": "40 Yr/M"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "3",
+        "status": "final",
+        "code": {
+          "text": "Collection Date"
+        },
+        "subject": {
+          "reference": "Patient/76fa0208-310a-4700-8c01-38bd520cf72e"
+        },
+        "valueString": "20-Jan-2023 13:08"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "4",
+        "status": "final",
+        "code": {
+          "text": "Acceptance Date"
+        },
+        "subject": {
+          "reference": "Patient/76fa0208-310a-4700-8c01-38bd520cf72e"
+        },
+        "valueString": "20-Jan-2023 13:15"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "5",
+        "status": "final",
+        "code": {
+          "text": "Reporting Date"
+        },
+        "subject": {
+          "reference": "Patient/76fa0208-310a-4700-8c01-38bd520cf72e"
+        },
+        "valueString": "25-Jan-2023 16:11"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "6",
+        "status": "final",
+        "code": {
+          "text": "Sample No."
+        },
+        "subject": {
+          "reference": "Patient/76fa0208-310a-4700-8c01-38bd520cf72e"
+        },
+        "valueString": "-"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "7",
+        "status": "final",
+        "code": {
+          "text": "Lab No."
+        },
+        "subject": {
+          "reference": "Patient/76fa0208-310a-4700-8c01-38bd520cf72e"
+        },
+        "valueString": "23FN0081"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "8",
+        "status": "final",
+        "code": {
+          "text": "Referred Doctor"
+        },
+        "subject": {
+          "reference": "Patient/76fa0208-310a-4700-8c01-38bd520cf72e"
+        },
+        "valueString": "-"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "9",
+        "status": "final",
+        "code": {
+          "text": "Patient Type"
+        },
+        "subject": {
+          "reference": "Patient/76fa0208-310a-4700-8c01-38bd520cf72e"
+        },
+        "valueString": "OPD"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Practitioner",
+        "id": "51b3edd1-0572-46d7-a831-986774aedff8",
+        "name": [
+          {
+            "text": "Unknown"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Organization",
+        "id": "0120-3063311-13",
+        "name": "C-DAC Centre for Development of Advanced Computing"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "543fd3e6-ea1a-4a1d-8e59-7b47fe94f2bc",
+        "name": [
+          {
+            "text": "anonymous",
+            "given": [
+              "anonymous"
+            ]
+          }
+        ],
+        "gender": "female"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DiagnosticReport",
+        "id": "23LB0272",
+        "status": "final",
+        "code": {
+          "text": "LIQUID BASED CYTOLOGY - GYNAEC CERVICAL CYTOLOGY"
+        },
+        "subject": {
+          "reference": "Patient/543fd3e6-ea1a-4a1d-8e59-7b47fe94f2bc"
+        },
+        "result": [
+          {
+            "reference": "Observation/1"
+          }
+        ],
+        "conclusion": "Negative for intraepithelial lesion or malignancy with scant cellularity ."
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "Test-2.pdf",
+        "status": "current",
+        "subject": {
+          "reference": "Patient/543fd3e6-ea1a-4a1d-8e59-7b47fe94f2bc"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "application/pdf",
+              "title": "Test 2.pdf",
+              "url": "urn:uuid:Test-2.pdf"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "1",
+        "status": "final",
+        "code": {
+          "text": "Liquid Based Cytology"
+        },
+        "subject": {
+          "reference": "Patient/543fd3e6-ea1a-4a1d-8e59-7b47fe94f2bc"
+        },
+        "valueString": "Negative for intraepithelial lesion or malignancy with scant cellularity"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Practitioner",
+        "id": "fc10aa38-5971-44de-becc-994c72139e7d",
+        "name": [
+          {
+            "text": "anonymous"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Organization",
+        "id": "9e45e55f-d9d1-4d12-9a8b-ce0dc816e04c",
+        "name": "Department of Pathology And Lab Medicine"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "152923b0-06dc-4858-ba92-f4c3c6dcb03d",
+        "name": [
+          {
+            "text": "anonymous",
+            "given": [
+              "anonymous"
+            ]
+          }
+        ],
+        "gender": "unknown"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DiagnosticReport",
+        "id": "216a0655-8387-4d1a-bb0b-7ed7050bb77c",
+        "status": "final",
+        "code": {
+          "text": "Diagnostic Report"
+        },
+        "subject": {
+          "reference": "Patient/152923b0-06dc-4858-ba92-f4c3c6dcb03d"
+        },
+        "result": [
+          {
+            "reference": "Observation/fd3e6015-0eb5-462c-9fa6-3c7a986eca04"
+          },
+          {
+            "reference": "Observation/4e157b62-926e-4ae0-843c-4b7d9a3de374"
+          },
+          {
+            "reference": "Observation/d30b6d77-f659-49ca-bbd4-6eba768e9982"
+          },
+          {
+            "reference": "Observation/bf7223b3-b149-427a-a443-15883608e18b"
+          },
+          {
+            "reference": "Observation/e083cf00-a63a-4bee-b37f-d82e4aee1ff9"
+          },
+          {
+            "reference": "Observation/638e231b-6dc9-4c03-95c0-2cc4e3c020fc"
+          },
+          {
+            "reference": "Observation/1c783d5c-0a13-4780-ba2b-7bee65768e0d"
+          },
+          {
+            "reference": "Observation/7a89b1e6-4d5f-4dc5-8352-4553dea7bf68"
+          },
+          {
+            "reference": "Observation/66e47666-6a9d-4f26-a5d6-ab30e70ae4d0"
+          },
+          {
+            "reference": "Observation/84d48d84-16b7-434c-b317-2a5258986b72"
+          },
+          {
+            "reference": "Observation/7f4d9c78-7d16-4bec-9e88-bba33ae0e386"
+          },
+          {
+            "reference": "Observation/9114a727-3102-490e-9ba4-00bc9ab915a7"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "Test-2.pdf",
+        "status": "current",
+        "subject": {
+          "reference": "Patient/152923b0-06dc-4858-ba92-f4c3c6dcb03d"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "application/pdf",
+              "title": "Test 2.pdf",
+              "url": "urn:uuid:Test-2.pdf"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "fd3e6015-0eb5-462c-9fa6-3c7a986eca04",
+        "status": "final",
+        "code": {
+          "text": "Sample Type"
+        },
+        "subject": {
+          "reference": "Patient/152923b0-06dc-4858-ba92-f4c3c6dcb03d"
+        },
+        "valueString": "Lbc"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "4e157b62-926e-4ae0-843c-4b7d9a3de374",
+        "status": "final",
+        "code": {
+          "text": "Age/Sex"
+        },
+        "subject": {
+          "reference": "Patient/152923b0-06dc-4858-ba92-f4c3c6dcb03d"
+        },
+        "valueString": "47 Yr/F"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "d30b6d77-f659-49ca-bbd4-6eba768e9982",
+        "status": "final",
+        "code": {
+          "text": "Collection Date"
+        },
+        "subject": {
+          "reference": "Patient/152923b0-06dc-4858-ba92-f4c3c6dcb03d"
+        },
+        "valueString": "19-Jan-2023 15:26"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "bf7223b3-b149-427a-a443-15883608e18b",
+        "status": "final",
+        "code": {
+          "text": "Acceptance Date"
+        },
+        "subject": {
+          "reference": "Patient/152923b0-06dc-4858-ba92-f4c3c6dcb03d"
+        },
+        "valueString": "19-Jan-2023 16:13"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "e083cf00-a63a-4bee-b37f-d82e4aee1ff9",
+        "status": "final",
+        "code": {
+          "text": "Reporting Date"
+        },
+        "subject": {
+          "reference": "Patient/152923b0-06dc-4858-ba92-f4c3c6dcb03d"
+        },
+        "valueString": "24-Jan-2023 13:07"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "638e231b-6dc9-4c03-95c0-2cc4e3c020fc",
+        "status": "final",
+        "code": {
+          "text": "Lab No."
+        },
+        "subject": {
+          "reference": "Patient/152923b0-06dc-4858-ba92-f4c3c6dcb03d"
+        },
+        "valueString": "23LB0276"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "1c783d5c-0a13-4780-ba2b-7bee65768e0d",
+        "status": "final",
+        "code": {
+          "text": "Patient Type"
+        },
+        "subject": {
+          "reference": "Patient/152923b0-06dc-4858-ba92-f4c3c6dcb03d"
+        },
+        "valueString": "OPD"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "7a89b1e6-4d5f-4dc5-8352-4553dea7bf68",
+        "status": "final",
+        "code": {
+          "text": "Sample No."
+        },
+        "subject": {
+          "reference": "Patient/152923b0-06dc-4858-ba92-f4c3c6dcb03d"
+        },
+        "valueString": "-"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "66e47666-6a9d-4f26-a5d6-ab30e70ae4d0",
+        "status": "final",
+        "code": {
+          "text": "CR No."
+        },
+        "subject": {
+          "reference": "Patient/152923b0-06dc-4858-ba92-f4c3c6dcb03d"
+        },
+        "valueString": "-"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "84d48d84-16b7-434c-b317-2a5258986b72",
+        "status": "final",
+        "code": {
+          "text": "Referred Doctor"
+        },
+        "subject": {
+          "reference": "Patient/152923b0-06dc-4858-ba92-f4c3c6dcb03d"
+        },
+        "valueString": "-"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "7f4d9c78-7d16-4bec-9e88-bba33ae0e386",
+        "status": "final",
+        "code": {
+          "text": "ABHA NO"
+        },
+        "subject": {
+          "reference": "Patient/152923b0-06dc-4858-ba92-f4c3c6dcb03d"
+        },
+        "valueString": "-"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "9114a727-3102-490e-9ba4-00bc9ab915a7",
+        "status": "final",
+        "code": {
+          "text": "ABHA ADDRESS"
+        },
+        "subject": {
+          "reference": "Patient/152923b0-06dc-4858-ba92-f4c3c6dcb03d"
+        },
+        "valueString": "-"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Practitioner",
+        "id": "3e84a5d7-c137-447d-b8e5-dae968534dc3",
+        "name": [
+          {
+            "text": "anonymous"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Organization",
+        "id": "40a28cdd-1eef-4801-ac79-d7ce6f3e04ec",
+        "name": "C-DAC Centre for Development of Advanced Computing"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "b71d68e9-66f9-4101-a224-8e6553a36295",
+        "name": [
+          {
+            "text": "anonymous",
+            "given": [
+              "anonymous"
+            ]
+          }
+        ],
+        "gender": "unknown"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DiagnosticReport",
+        "id": "e0e71186-6d76-4840-af6f-0853d8aceafb",
+        "status": "final",
+        "code": {
+          "text": "Diagnostic Report"
+        },
+        "subject": {
+          "reference": "Patient/b71d68e9-66f9-4101-a224-8e6553a36295"
+        },
+        "result": [
+          {
+            "reference": "Observation/1a3a24f1-a45b-42ba-900b-75fb1f94af71"
+          },
+          {
+            "reference": "Observation/ed73f9ae-51dd-4dc5-94e9-c9a8f38a3e8e"
+          },
+          {
+            "reference": "Observation/15cfe094-fbed-44f6-a288-a3bab4c55373"
+          },
+          {
+            "reference": "Observation/d491e722-ca53-4e20-8c4c-969dc89f3e00"
+          },
+          {
+            "reference": "Observation/36d31774-0528-43ff-92be-b1edeb2e95fd"
+          },
+          {
+            "reference": "Observation/5ff97b61-ce7b-45b8-97d3-45878eb9bc81"
+          },
+          {
+            "reference": "Observation/cf320869-6058-4fd7-9995-90041cf57b33"
+          },
+          {
+            "reference": "Observation/66b48d01-4f85-427c-af83-312b15b865e6"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "Test-2.pdf",
+        "status": "current",
+        "subject": {
+          "reference": "Patient/b71d68e9-66f9-4101-a224-8e6553a36295"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "application/pdf",
+              "title": "Test 2.pdf",
+              "url": "urn:uuid:Test-2.pdf"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "1a3a24f1-a45b-42ba-900b-75fb1f94af71",
+        "status": "final",
+        "code": {
+          "text": "Volume"
+        },
+        "subject": {
+          "reference": "Patient/b71d68e9-66f9-4101-a224-8e6553a36295"
+        },
+        "valueString": "3ml"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "ed73f9ae-51dd-4dc5-94e9-c9a8f38a3e8e",
+        "status": "final",
+        "code": {
+          "text": "Colour"
+        },
+        "subject": {
+          "reference": "Patient/b71d68e9-66f9-4101-a224-8e6553a36295"
+        },
+        "valueString": "pale yellow"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "15cfe094-fbed-44f6-a288-a3bab4c55373",
+        "status": "final",
+        "code": {
+          "text": "appearance"
+        },
+        "subject": {
+          "reference": "Patient/b71d68e9-66f9-4101-a224-8e6553a36295"
+        },
+        "valueString": "clear"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "d491e722-ca53-4e20-8c4c-969dc89f3e00",
+        "status": "final",
+        "code": {
+          "text": "Clot"
+        },
+        "subject": {
+          "reference": "Patient/b71d68e9-66f9-4101-a224-8e6553a36295"
+        },
+        "valueString": "absent"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "36d31774-0528-43ff-92be-b1edeb2e95fd",
+        "status": "final",
+        "code": {
+          "text": "Cytocentrifuge smears"
+        },
+        "subject": {
+          "reference": "Patient/b71d68e9-66f9-4101-a224-8e6553a36295"
+        },
+        "valueString": "scantly cellular"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "5ff97b61-ce7b-45b8-97d3-45878eb9bc81",
+        "status": "final",
+        "code": {
+          "text": "lymphocytes"
+        },
+        "subject": {
+          "reference": "Patient/b71d68e9-66f9-4101-a224-8e6553a36295"
+        },
+        "valueString": "scattered"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "cf320869-6058-4fd7-9995-90041cf57b33",
+        "status": "final",
+        "code": {
+          "text": "atypical cells"
+        },
+        "subject": {
+          "reference": "Patient/b71d68e9-66f9-4101-a224-8e6553a36295"
+        },
+        "valueString": "No"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "66b48d01-4f85-427c-af83-312b15b865e6",
+        "status": "final",
+        "code": {
+          "text": "malignancy"
+        },
+        "subject": {
+          "reference": "Patient/b71d68e9-66f9-4101-a224-8e6553a36295"
+        },
+        "valueString": "Negative for malignancy"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Practitioner",
+        "id": "6c05a68e-362c-4787-a059-3c0c89c83800",
+        "name": [
+          {
+            "text": "anonymous"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Organization",
+        "id": "01120-3063311-13",
+        "name": "C-DAC Centre for Development of Advanced Computing"
+      }
+    }
+  ]
+}

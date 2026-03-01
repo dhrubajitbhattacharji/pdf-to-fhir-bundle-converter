@@ -1,0 +1,1756 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "67915e37-ef41-4328-a16e-3e91e37d97f0",
+        "name": [
+          {
+            "text": "anonymous",
+            "given": [
+              "anonymous"
+            ]
+          }
+        ],
+        "gender": "female"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DiagnosticReport",
+        "id": "0d9df6f5-81d2-46ef-9244-1cf486136fb5",
+        "status": "final",
+        "code": {
+          "text": "Diagnostic Report"
+        },
+        "subject": {
+          "reference": "Patient/67915e37-ef41-4328-a16e-3e91e37d97f0"
+        },
+        "result": [
+          {
+            "reference": "Observation/Hemoglobin"
+          },
+          {
+            "reference": "Observation/HCT"
+          },
+          {
+            "reference": "Observation/RBC"
+          },
+          {
+            "reference": "Observation/MCV"
+          },
+          {
+            "reference": "Observation/MCH"
+          },
+          {
+            "reference": "Observation/MCHC"
+          },
+          {
+            "reference": "Observation/Red-Cell-Distribution-Width--RDW-CV-"
+          },
+          {
+            "reference": "Observation/Total-Leukocyte-Count-TLC-"
+          },
+          {
+            "reference": "Observation/Neutrophils"
+          },
+          {
+            "reference": "Observation/Lymphocytes"
+          },
+          {
+            "reference": "Observation/Monocytes"
+          },
+          {
+            "reference": "Observation/Eosinophils"
+          },
+          {
+            "reference": "Observation/Basophil"
+          },
+          {
+            "reference": "Observation/Absolute-Neutrophil-Count"
+          },
+          {
+            "reference": "Observation/Absolute-Lymphocyte-Count"
+          },
+          {
+            "reference": "Observation/Absolute-Monocyte-Count"
+          },
+          {
+            "reference": "Observation/Absolute-Eosinophil-Count"
+          },
+          {
+            "reference": "Observation/Absolute-Basophil-Count"
+          },
+          {
+            "reference": "Observation/Platelet-Count"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "Test-1.pdf",
+        "status": "current",
+        "subject": {
+          "reference": "Patient/67915e37-ef41-4328-a16e-3e91e37d97f0"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "application/pdf",
+              "title": "Test 1.pdf",
+              "url": "urn:uuid:Test-1.pdf"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "Hemoglobin",
+        "status": "final",
+        "code": {
+          "text": "Hemoglobin"
+        },
+        "subject": {
+          "reference": "Patient/67915e37-ef41-4328-a16e-3e91e37d97f0"
+        },
+        "valueString": "11.5",
+        "referenceRange": [
+          {
+            "text": "12 - 15"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "HCT",
+        "status": "final",
+        "code": {
+          "text": "HCT"
+        },
+        "subject": {
+          "reference": "Patient/67915e37-ef41-4328-a16e-3e91e37d97f0"
+        },
+        "valueString": "36.5",
+        "referenceRange": [
+          {
+            "text": "36 - 46"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "RBC",
+        "status": "final",
+        "code": {
+          "text": "RBC"
+        },
+        "subject": {
+          "reference": "Patient/67915e37-ef41-4328-a16e-3e91e37d97f0"
+        },
+        "valueString": "3.90",
+        "referenceRange": [
+          {
+            "text": "3.8 - 4.8"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "MCV",
+        "status": "final",
+        "code": {
+          "text": "MCV"
+        },
+        "subject": {
+          "reference": "Patient/67915e37-ef41-4328-a16e-3e91e37d97f0"
+        },
+        "valueString": "93.6",
+        "referenceRange": [
+          {
+            "text": "83 - 101"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "MCH",
+        "status": "final",
+        "code": {
+          "text": "MCH"
+        },
+        "subject": {
+          "reference": "Patient/67915e37-ef41-4328-a16e-3e91e37d97f0"
+        },
+        "valueString": "29.5",
+        "referenceRange": [
+          {
+            "text": "27 - 32"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "MCHC",
+        "status": "final",
+        "code": {
+          "text": "MCHC"
+        },
+        "subject": {
+          "reference": "Patient/67915e37-ef41-4328-a16e-3e91e37d97f0"
+        },
+        "valueString": "31.5",
+        "referenceRange": [
+          {
+            "text": "31.5 - 34.5"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "Red-Cell-Distribution-Width--RDW-CV-",
+        "status": "final",
+        "code": {
+          "text": "Red Cell Distribution Width (RDW CV)"
+        },
+        "subject": {
+          "reference": "Patient/67915e37-ef41-4328-a16e-3e91e37d97f0"
+        },
+        "valueString": "14.8",
+        "referenceRange": [
+          {
+            "text": "11.6 - 14.0"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "Total-Leukocyte-Count-TLC-",
+        "status": "final",
+        "code": {
+          "text": "Total Leukocyte Count(TLC)"
+        },
+        "subject": {
+          "reference": "Patient/67915e37-ef41-4328-a16e-3e91e37d97f0"
+        },
+        "valueString": "14.32",
+        "referenceRange": [
+          {
+            "text": "4 - 10"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "Neutrophils",
+        "status": "final",
+        "code": {
+          "text": "Neutrophils"
+        },
+        "subject": {
+          "reference": "Patient/67915e37-ef41-4328-a16e-3e91e37d97f0"
+        },
+        "valueString": "85.8",
+        "referenceRange": [
+          {
+            "text": "40 - 80"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "Lymphocytes",
+        "status": "final",
+        "code": {
+          "text": "Lymphocytes"
+        },
+        "subject": {
+          "reference": "Patient/67915e37-ef41-4328-a16e-3e91e37d97f0"
+        },
+        "valueString": "8.2",
+        "referenceRange": [
+          {
+            "text": "20 - 40"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "Monocytes",
+        "status": "final",
+        "code": {
+          "text": "Monocytes"
+        },
+        "subject": {
+          "reference": "Patient/67915e37-ef41-4328-a16e-3e91e37d97f0"
+        },
+        "valueString": "5.7",
+        "referenceRange": [
+          {
+            "text": "2 - 10"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "Eosinophils",
+        "status": "final",
+        "code": {
+          "text": "Eosinophils"
+        },
+        "subject": {
+          "reference": "Patient/67915e37-ef41-4328-a16e-3e91e37d97f0"
+        },
+        "valueString": "0.2",
+        "referenceRange": [
+          {
+            "text": "01 - 06"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "Basophil",
+        "status": "final",
+        "code": {
+          "text": "Basophil"
+        },
+        "subject": {
+          "reference": "Patient/67915e37-ef41-4328-a16e-3e91e37d97f0"
+        },
+        "valueString": "0.1",
+        "referenceRange": [
+          {
+            "text": "00 - 01"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "Absolute-Neutrophil-Count",
+        "status": "final",
+        "code": {
+          "text": "Absolute Neutrophil Count"
+        },
+        "subject": {
+          "reference": "Patient/67915e37-ef41-4328-a16e-3e91e37d97f0"
+        },
+        "valueString": "12.29",
+        "referenceRange": [
+          {
+            "text": "2 - 7"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "Absolute-Lymphocyte-Count",
+        "status": "final",
+        "code": {
+          "text": "Absolute Lymphocyte Count"
+        },
+        "subject": {
+          "reference": "Patient/67915e37-ef41-4328-a16e-3e91e37d97f0"
+        },
+        "valueString": "1.17",
+        "referenceRange": [
+          {
+            "text": "1 - 3"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "Absolute-Monocyte-Count",
+        "status": "final",
+        "code": {
+          "text": "Absolute Monocyte Count"
+        },
+        "subject": {
+          "reference": "Patient/67915e37-ef41-4328-a16e-3e91e37d97f0"
+        },
+        "valueString": "0.82",
+        "referenceRange": [
+          {
+            "text": "0.2 - 1.0"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "Absolute-Eosinophil-Count",
+        "status": "final",
+        "code": {
+          "text": "Absolute Eosinophil Count"
+        },
+        "subject": {
+          "reference": "Patient/67915e37-ef41-4328-a16e-3e91e37d97f0"
+        },
+        "valueString": "0.03",
+        "referenceRange": [
+          {
+            "text": "0.02 - 0.5"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "Absolute-Basophil-Count",
+        "status": "final",
+        "code": {
+          "text": "Absolute Basophil Count"
+        },
+        "subject": {
+          "reference": "Patient/67915e37-ef41-4328-a16e-3e91e37d97f0"
+        },
+        "valueString": "0.01",
+        "referenceRange": [
+          {
+            "text": "0.02 - 0.10"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "Platelet-Count",
+        "status": "final",
+        "code": {
+          "text": "Platelet Count"
+        },
+        "subject": {
+          "reference": "Patient/67915e37-ef41-4328-a16e-3e91e37d97f0"
+        },
+        "valueString": "231",
+        "referenceRange": [
+          {
+            "text": "150 - 410"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Practitioner",
+        "id": "26e6fc32-b3e7-400a-b6af-7a103114ba06",
+        "name": [
+          {
+            "text": "anonymous"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Organization",
+        "id": "f4bb2d13-1ab9-41cb-939a-6a4566962f14",
+        "name": "C-DAC Centre for Development of Advanced Computing"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "482c6de9-e2ae-4987-905e-05e938c20eac",
+        "name": [
+          {
+            "text": "anonymous",
+            "given": [
+              "anonymous"
+            ]
+          }
+        ],
+        "gender": "unknown"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DiagnosticReport",
+        "id": "846a84fd-fa2b-4d1f-9be3-58426e44a8b0",
+        "status": "final",
+        "code": {
+          "text": "Diagnostic Report"
+        },
+        "subject": {
+          "reference": "Patient/482c6de9-e2ae-4987-905e-05e938c20eac"
+        },
+        "result": [
+          {
+            "reference": "Observation/Hemoglobin"
+          },
+          {
+            "reference": "Observation/HCT"
+          },
+          {
+            "reference": "Observation/RBC"
+          },
+          {
+            "reference": "Observation/MCV"
+          },
+          {
+            "reference": "Observation/MCH"
+          },
+          {
+            "reference": "Observation/MCHC"
+          },
+          {
+            "reference": "Observation/Red-Cell-Distribution-Width--RDW-CV-"
+          },
+          {
+            "reference": "Observation/Total-Leukocyte-Count-TLC-"
+          },
+          {
+            "reference": "Observation/Neutrophils"
+          },
+          {
+            "reference": "Observation/Lymphocytes"
+          },
+          {
+            "reference": "Observation/Monocytes"
+          },
+          {
+            "reference": "Observation/Eosinophils"
+          },
+          {
+            "reference": "Observation/Basophil"
+          },
+          {
+            "reference": "Observation/Absolute-Neutrophil-Count"
+          },
+          {
+            "reference": "Observation/Absolute-Lymphocyte-Count"
+          },
+          {
+            "reference": "Observation/Absolute-Monocyte-Count"
+          },
+          {
+            "reference": "Observation/Absolute-Eosinophil-Count"
+          },
+          {
+            "reference": "Observation/Absolute-Basophil-Count"
+          },
+          {
+            "reference": "Observation/Platelet-Count"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "Test-1.pdf",
+        "status": "current",
+        "subject": {
+          "reference": "Patient/482c6de9-e2ae-4987-905e-05e938c20eac"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "application/pdf",
+              "title": "Test 1.pdf",
+              "url": "urn:uuid:Test-1.pdf"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "Hemoglobin",
+        "status": "final",
+        "code": {
+          "text": "Hemoglobin"
+        },
+        "subject": {
+          "reference": "Patient/482c6de9-e2ae-4987-905e-05e938c20eac"
+        },
+        "valueString": "9.5",
+        "referenceRange": [
+          {
+            "text": "12 - 15"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "HCT",
+        "status": "final",
+        "code": {
+          "text": "HCT"
+        },
+        "subject": {
+          "reference": "Patient/482c6de9-e2ae-4987-905e-05e938c20eac"
+        },
+        "valueString": "28.6",
+        "referenceRange": [
+          {
+            "text": "36 - 46"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "RBC",
+        "status": "final",
+        "code": {
+          "text": "RBC"
+        },
+        "subject": {
+          "reference": "Patient/482c6de9-e2ae-4987-905e-05e938c20eac"
+        },
+        "valueString": "3.49",
+        "referenceRange": [
+          {
+            "text": "3.8 - 4.8"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "MCV",
+        "status": "final",
+        "code": {
+          "text": "MCV"
+        },
+        "subject": {
+          "reference": "Patient/482c6de9-e2ae-4987-905e-05e938c20eac"
+        },
+        "valueString": "81.9",
+        "referenceRange": [
+          {
+            "text": "83 - 101"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "MCH",
+        "status": "final",
+        "code": {
+          "text": "MCH"
+        },
+        "subject": {
+          "reference": "Patient/482c6de9-e2ae-4987-905e-05e938c20eac"
+        },
+        "valueString": "27.2",
+        "referenceRange": [
+          {
+            "text": "27 - 32"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "MCHC",
+        "status": "final",
+        "code": {
+          "text": "MCHC"
+        },
+        "subject": {
+          "reference": "Patient/482c6de9-e2ae-4987-905e-05e938c20eac"
+        },
+        "valueString": "33.2",
+        "referenceRange": [
+          {
+            "text": "31.5 - 34.5"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "Red-Cell-Distribution-Width--RDW-CV-",
+        "status": "final",
+        "code": {
+          "text": "Red Cell Distribution Width (RDW CV)"
+        },
+        "subject": {
+          "reference": "Patient/482c6de9-e2ae-4987-905e-05e938c20eac"
+        },
+        "valueString": "17.2",
+        "referenceRange": [
+          {
+            "text": "11.6 - 14.0"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "Total-Leukocyte-Count-TLC-",
+        "status": "final",
+        "code": {
+          "text": "Total Leukocyte Count(TLC)"
+        },
+        "subject": {
+          "reference": "Patient/482c6de9-e2ae-4987-905e-05e938c20eac"
+        },
+        "valueString": "10.98",
+        "referenceRange": [
+          {
+            "text": "4 - 10"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "Neutrophils",
+        "status": "final",
+        "code": {
+          "text": "Neutrophils"
+        },
+        "subject": {
+          "reference": "Patient/482c6de9-e2ae-4987-905e-05e938c20eac"
+        },
+        "valueString": "81.4",
+        "referenceRange": [
+          {
+            "text": "40 - 80"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "Lymphocytes",
+        "status": "final",
+        "code": {
+          "text": "Lymphocytes"
+        },
+        "subject": {
+          "reference": "Patient/482c6de9-e2ae-4987-905e-05e938c20eac"
+        },
+        "valueString": "16.4",
+        "referenceRange": [
+          {
+            "text": "20 - 40"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "Monocytes",
+        "status": "final",
+        "code": {
+          "text": "Monocytes"
+        },
+        "subject": {
+          "reference": "Patient/482c6de9-e2ae-4987-905e-05e938c20eac"
+        },
+        "valueString": "2.0",
+        "referenceRange": [
+          {
+            "text": "2 - 10"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "Eosinophils",
+        "status": "final",
+        "code": {
+          "text": "Eosinophils"
+        },
+        "subject": {
+          "reference": "Patient/482c6de9-e2ae-4987-905e-05e938c20eac"
+        },
+        "valueString": "0.1",
+        "referenceRange": [
+          {
+            "text": "01 - 06"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "Basophil",
+        "status": "final",
+        "code": {
+          "text": "Basophil"
+        },
+        "subject": {
+          "reference": "Patient/482c6de9-e2ae-4987-905e-05e938c20eac"
+        },
+        "valueString": "0.1",
+        "referenceRange": [
+          {
+            "text": "00 - 01"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "Absolute-Neutrophil-Count",
+        "status": "final",
+        "code": {
+          "text": "Absolute Neutrophil Count"
+        },
+        "subject": {
+          "reference": "Patient/482c6de9-e2ae-4987-905e-05e938c20eac"
+        },
+        "valueString": "8.94",
+        "referenceRange": [
+          {
+            "text": "2 - 7"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "Absolute-Lymphocyte-Count",
+        "status": "final",
+        "code": {
+          "text": "Absolute Lymphocyte Count"
+        },
+        "subject": {
+          "reference": "Patient/482c6de9-e2ae-4987-905e-05e938c20eac"
+        },
+        "valueString": "1.80",
+        "referenceRange": [
+          {
+            "text": "1 - 3"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "Absolute-Monocyte-Count",
+        "status": "final",
+        "code": {
+          "text": "Absolute Monocyte Count"
+        },
+        "subject": {
+          "reference": "Patient/482c6de9-e2ae-4987-905e-05e938c20eac"
+        },
+        "valueString": "0.22",
+        "referenceRange": [
+          {
+            "text": "0.2 - 1.0"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "Absolute-Eosinophil-Count",
+        "status": "final",
+        "code": {
+          "text": "Absolute Eosinophil Count"
+        },
+        "subject": {
+          "reference": "Patient/482c6de9-e2ae-4987-905e-05e938c20eac"
+        },
+        "valueString": "0.01",
+        "referenceRange": [
+          {
+            "text": "0.02 - 0.5"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "Absolute-Basophil-Count",
+        "status": "final",
+        "code": {
+          "text": "Absolute Basophil Count"
+        },
+        "subject": {
+          "reference": "Patient/482c6de9-e2ae-4987-905e-05e938c20eac"
+        },
+        "valueString": "0.01",
+        "referenceRange": [
+          {
+            "text": "0.02 - 0.10"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "Platelet-Count",
+        "status": "final",
+        "code": {
+          "text": "Platelet Count"
+        },
+        "subject": {
+          "reference": "Patient/482c6de9-e2ae-4987-905e-05e938c20eac"
+        },
+        "valueString": "345",
+        "referenceRange": [
+          {
+            "text": "150 - 410"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Practitioner",
+        "id": "3ff4ec53-9ca2-421e-be15-edbaecb72242",
+        "name": [
+          {
+            "text": "anonymous"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Organization",
+        "id": "f54f1b6e-7a40-4331-8ceb-9371d53bd1e0",
+        "name": "C-DAC Centre for Development of Advanced Computing"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "114b0e6a-2761-4b33-8f37-2677141ae843",
+        "name": [
+          {
+            "text": "anonymous",
+            "given": [
+              "anonymous"
+            ]
+          }
+        ],
+        "gender": "female"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DiagnosticReport",
+        "id": "fa7fe503-856b-45f0-9f87-dcbbe25f79ad",
+        "status": "final",
+        "code": {
+          "text": "Diagnostic Report"
+        },
+        "subject": {
+          "reference": "Patient/114b0e6a-2761-4b33-8f37-2677141ae843"
+        },
+        "result": [
+          {
+            "reference": "Observation/Hemoglobin"
+          },
+          {
+            "reference": "Observation/HCT"
+          },
+          {
+            "reference": "Observation/RBC"
+          },
+          {
+            "reference": "Observation/MCV"
+          },
+          {
+            "reference": "Observation/MCH"
+          },
+          {
+            "reference": "Observation/MCHC"
+          },
+          {
+            "reference": "Observation/Red-Cell-Distribution-Width--RDW-CV-"
+          },
+          {
+            "reference": "Observation/Total-Leukocyte-Count-TLC-"
+          },
+          {
+            "reference": "Observation/Neutrophils"
+          },
+          {
+            "reference": "Observation/Lymphocytes"
+          },
+          {
+            "reference": "Observation/Monocytes"
+          },
+          {
+            "reference": "Observation/Eosinophils"
+          },
+          {
+            "reference": "Observation/Basophil"
+          },
+          {
+            "reference": "Observation/Absolute-Neutrophil-Count"
+          },
+          {
+            "reference": "Observation/Absolute-Lymphocyte-Count"
+          },
+          {
+            "reference": "Observation/Absolute-Monocyte-Count"
+          },
+          {
+            "reference": "Observation/Absolute-Eosinophil-Count"
+          },
+          {
+            "reference": "Observation/Absolute-Basophil-Count"
+          },
+          {
+            "reference": "Observation/Platelet-Count"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "Test-1.pdf",
+        "status": "current",
+        "subject": {
+          "reference": "Patient/114b0e6a-2761-4b33-8f37-2677141ae843"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "application/pdf",
+              "title": "Test 1.pdf",
+              "url": "urn:uuid:Test-1.pdf"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "Hemoglobin",
+        "status": "final",
+        "code": {
+          "text": "Hemoglobin"
+        },
+        "subject": {
+          "reference": "Patient/114b0e6a-2761-4b33-8f37-2677141ae843"
+        },
+        "valueString": "8.2",
+        "referenceRange": [
+          {
+            "text": "12 - 15"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "HCT",
+        "status": "final",
+        "code": {
+          "text": "HCT"
+        },
+        "subject": {
+          "reference": "Patient/114b0e6a-2761-4b33-8f37-2677141ae843"
+        },
+        "valueString": "26.4",
+        "referenceRange": [
+          {
+            "text": "36 - 46"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "RBC",
+        "status": "final",
+        "code": {
+          "text": "RBC"
+        },
+        "subject": {
+          "reference": "Patient/114b0e6a-2761-4b33-8f37-2677141ae843"
+        },
+        "valueString": "3.39",
+        "referenceRange": [
+          {
+            "text": "3.8 - 4.8"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "MCV",
+        "status": "final",
+        "code": {
+          "text": "MCV"
+        },
+        "subject": {
+          "reference": "Patient/114b0e6a-2761-4b33-8f37-2677141ae843"
+        },
+        "valueString": "77.9",
+        "referenceRange": [
+          {
+            "text": "83 - 101"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "MCH",
+        "status": "final",
+        "code": {
+          "text": "MCH"
+        },
+        "subject": {
+          "reference": "Patient/114b0e6a-2761-4b33-8f37-2677141ae843"
+        },
+        "valueString": "24.2",
+        "referenceRange": [
+          {
+            "text": "27 - 32"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "MCHC",
+        "status": "final",
+        "code": {
+          "text": "MCHC"
+        },
+        "subject": {
+          "reference": "Patient/114b0e6a-2761-4b33-8f37-2677141ae843"
+        },
+        "valueString": "31.1",
+        "referenceRange": [
+          {
+            "text": "31.5 - 34.5"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "Red-Cell-Distribution-Width--RDW-CV-",
+        "status": "final",
+        "code": {
+          "text": "Red Cell Distribution Width (RDW CV)"
+        },
+        "subject": {
+          "reference": "Patient/114b0e6a-2761-4b33-8f37-2677141ae843"
+        },
+        "valueString": "16.3",
+        "referenceRange": [
+          {
+            "text": "11.6 - 14.0"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "Total-Leukocyte-Count-TLC-",
+        "status": "final",
+        "code": {
+          "text": "Total Leukocyte Count(TLC)"
+        },
+        "subject": {
+          "reference": "Patient/114b0e6a-2761-4b33-8f37-2677141ae843"
+        },
+        "valueString": "7.47",
+        "referenceRange": [
+          {
+            "text": "4 - 10"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "Neutrophils",
+        "status": "final",
+        "code": {
+          "text": "Neutrophils"
+        },
+        "subject": {
+          "reference": "Patient/114b0e6a-2761-4b33-8f37-2677141ae843"
+        },
+        "valueString": "77.7",
+        "referenceRange": [
+          {
+            "text": "40 - 80"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "Lymphocytes",
+        "status": "final",
+        "code": {
+          "text": "Lymphocytes"
+        },
+        "subject": {
+          "reference": "Patient/114b0e6a-2761-4b33-8f37-2677141ae843"
+        },
+        "valueString": "14.3",
+        "referenceRange": [
+          {
+            "text": "20 - 40"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "Monocytes",
+        "status": "final",
+        "code": {
+          "text": "Monocytes"
+        },
+        "subject": {
+          "reference": "Patient/114b0e6a-2761-4b33-8f37-2677141ae843"
+        },
+        "valueString": "7.6",
+        "referenceRange": [
+          {
+            "text": "2 - 10"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "Eosinophils",
+        "status": "final",
+        "code": {
+          "text": "Eosinophils"
+        },
+        "subject": {
+          "reference": "Patient/114b0e6a-2761-4b33-8f37-2677141ae843"
+        },
+        "valueString": "0.4",
+        "referenceRange": [
+          {
+            "text": "01 - 06"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "Basophil",
+        "status": "final",
+        "code": {
+          "text": "Basophil"
+        },
+        "subject": {
+          "reference": "Patient/114b0e6a-2761-4b33-8f37-2677141ae843"
+        },
+        "valueString": "0.0",
+        "referenceRange": [
+          {
+            "text": "00 - 01"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "Absolute-Neutrophil-Count",
+        "status": "final",
+        "code": {
+          "text": "Absolute Neutrophil Count"
+        },
+        "subject": {
+          "reference": "Patient/114b0e6a-2761-4b33-8f37-2677141ae843"
+        },
+        "valueString": "5.80",
+        "referenceRange": [
+          {
+            "text": "2 - 7"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "Absolute-Lymphocyte-Count",
+        "status": "final",
+        "code": {
+          "text": "Absolute Lymphocyte Count"
+        },
+        "subject": {
+          "reference": "Patient/114b0e6a-2761-4b33-8f37-2677141ae843"
+        },
+        "valueString": "1.07",
+        "referenceRange": [
+          {
+            "text": "1 - 3"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "Absolute-Monocyte-Count",
+        "status": "final",
+        "code": {
+          "text": "Absolute Monocyte Count"
+        },
+        "subject": {
+          "reference": "Patient/114b0e6a-2761-4b33-8f37-2677141ae843"
+        },
+        "valueString": "0.57",
+        "referenceRange": [
+          {
+            "text": "0.2 - 1.0"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "Absolute-Eosinophil-Count",
+        "status": "final",
+        "code": {
+          "text": "Absolute Eosinophil Count"
+        },
+        "subject": {
+          "reference": "Patient/114b0e6a-2761-4b33-8f37-2677141ae843"
+        },
+        "valueString": "0.03",
+        "referenceRange": [
+          {
+            "text": "0.02 - 0.5"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "Absolute-Basophil-Count",
+        "status": "final",
+        "code": {
+          "text": "Absolute Basophil Count"
+        },
+        "subject": {
+          "reference": "Patient/114b0e6a-2761-4b33-8f37-2677141ae843"
+        },
+        "valueString": "0.00",
+        "referenceRange": [
+          {
+            "text": "0.02 - 0.10"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "Platelet-Count",
+        "status": "final",
+        "code": {
+          "text": "Platelet Count"
+        },
+        "subject": {
+          "reference": "Patient/114b0e6a-2761-4b33-8f37-2677141ae843"
+        },
+        "valueString": "289",
+        "referenceRange": [
+          {
+            "text": "150 - 410"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Practitioner",
+        "id": "8a38abbf-d9bb-4d46-83e5-8743827db7ba",
+        "name": [
+          {
+            "text": "anonymous"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Organization",
+        "id": "d7a76fa2-b3d9-4406-86d7-aa1b24eaa25f",
+        "name": "C-DAC Centre for Development of Advanced Computing"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "c1462e23-9fa6-40fc-832b-3a38c0024399",
+        "name": [
+          {
+            "text": "anonymous",
+            "given": [
+              "anonymous"
+            ]
+          }
+        ],
+        "gender": "unknown"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DiagnosticReport",
+        "id": "230101AP015",
+        "status": "final",
+        "code": {
+          "text": "Diagnostic Report"
+        },
+        "subject": {
+          "reference": "Patient/c1462e23-9fa6-40fc-832b-3a38c0024399"
+        },
+        "result": [
+          {
+            "reference": "Observation/1"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "Test-1.pdf",
+        "status": "current",
+        "subject": {
+          "reference": "Patient/c1462e23-9fa6-40fc-832b-3a38c0024399"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "application/pdf",
+              "title": "Test 1.pdf",
+              "url": "urn:uuid:Test-1.pdf"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "1",
+        "status": "final",
+        "code": {
+          "text": "Activated Partial Thromboplastin Time (APTT)"
+        },
+        "subject": {
+          "reference": "Patient/c1462e23-9fa6-40fc-832b-3a38c0024399"
+        },
+        "valueString": "> 180",
+        "referenceRange": [
+          {
+            "text": "23.2 - 32.4"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Practitioner",
+        "id": "cd036ade-f2c8-4289-a46e-142c54e3f5c8",
+        "name": [
+          {
+            "text": "anonymous"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Organization",
+        "id": "cd56e455-2203-4584-892d-44547770eef1",
+        "name": "C-DAC Centre for Development of Advanced Computing"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "e230d008-7a0b-4ee3-900e-0215feac3606",
+        "name": [
+          {
+            "text": "anonymous",
+            "given": [
+              "anonymous"
+            ]
+          }
+        ],
+        "gender": "unknown"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DiagnosticReport",
+        "id": "01f6310b-de0e-4291-ae38-4978858b853c",
+        "status": "final",
+        "code": {
+          "text": "Diagnostic Report"
+        },
+        "subject": {
+          "reference": "Patient/e230d008-7a0b-4ee3-900e-0215feac3606"
+        },
+        "result": [
+          {
+            "reference": "Observation/Blood-Group"
+          },
+          {
+            "reference": "Observation/RH-Type"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "Test-1.pdf",
+        "status": "current",
+        "subject": {
+          "reference": "Patient/e230d008-7a0b-4ee3-900e-0215feac3606"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "application/pdf",
+              "title": "Test 1.pdf",
+              "url": "urn:uuid:Test-1.pdf"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "Blood-Group",
+        "status": "final",
+        "code": {
+          "text": "Blood Group"
+        },
+        "subject": {
+          "reference": "Patient/e230d008-7a0b-4ee3-900e-0215feac3606"
+        },
+        "valueString": "B"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "RH-Type",
+        "status": "final",
+        "code": {
+          "text": "RH Type"
+        },
+        "subject": {
+          "reference": "Patient/e230d008-7a0b-4ee3-900e-0215feac3606"
+        },
+        "valueString": "Positive"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Practitioner",
+        "id": "d5c9d958-a487-438b-83f9-ca22c9ccc9fe",
+        "name": [
+          {
+            "text": "T M B B"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Organization",
+        "id": "fde03a03-e19d-49df-b8fb-ab3d9d6021ff",
+        "name": "C-DAC Centre for Development of Advanced Computing"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "f6c7a396-ca89-4296-b1d1-b65f2e9d94b1",
+        "name": [
+          {
+            "text": "anonymous",
+            "given": [
+              "anonymous"
+            ]
+          }
+        ],
+        "gender": "unknown"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DiagnosticReport",
+        "id": "230101PT026",
+        "status": "final",
+        "code": {
+          "text": "Diagnostic Report"
+        },
+        "subject": {
+          "reference": "Patient/f6c7a396-ca89-4296-b1d1-b65f2e9d94b1"
+        },
+        "result": [
+          {
+            "reference": "Observation/1"
+          },
+          {
+            "reference": "Observation/2"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "Test-1.pdf",
+        "status": "current",
+        "subject": {
+          "reference": "Patient/f6c7a396-ca89-4296-b1d1-b65f2e9d94b1"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "application/pdf",
+              "title": "Test 1.pdf",
+              "url": "urn:uuid:Test-1.pdf"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "1",
+        "status": "final",
+        "code": {
+          "text": "Prothrombin time (PT)"
+        },
+        "subject": {
+          "reference": "Patient/f6c7a396-ca89-4296-b1d1-b65f2e9d94b1"
+        },
+        "valueString": "11.5",
+        "referenceRange": [
+          {
+            "text": "09.6 - 12.2"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Observation",
+        "id": "2",
+        "status": "final",
+        "code": {
+          "text": "International Normalised Ratio (INR)"
+        },
+        "subject": {
+          "reference": "Patient/f6c7a396-ca89-4296-b1d1-b65f2e9d94b1"
+        },
+        "valueString": "1.2"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Practitioner",
+        "id": "0377273a-8fa2-47b7-b6f2-98a511d4c8c5",
+        "name": [
+          {
+            "text": "anonymous"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Organization",
+        "id": "5664afd6-1e41-4f8a-b0d5-e73a3899cf71",
+        "name": "C-DAC Centre for Development of Advanced Computing"
+      }
+    }
+  ]}

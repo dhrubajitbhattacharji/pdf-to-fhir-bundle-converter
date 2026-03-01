@@ -1,0 +1,131 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "resource": {
+        "resourceType": "Patient",
+        "id": "04368---224455--228855",
+        "name": [
+          {
+            "text": "G L HOSPTIAL",
+            "given": [
+              "G",
+              "L"
+            ],
+            "family": "HOSPTIAL"
+          }
+        ],
+        "gender": "unknown"
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Composition",
+        "id": "04368---224455--228855",
+        "status": "final",
+        "type": {
+          "text": "Discharge Summary"
+        },
+        "subject": {
+          "reference": "Patient/04368---224455--228855"
+        },
+        "date": "2024-12-03",
+        "author": [
+          {
+            "reference": "Practitioner/Reg.No--0"
+          }
+        ],
+        "title": "DISCHARGE SUMMARY",
+        "section": [
+          {
+            "title": "Chief Complaint",
+            "text": {
+              "status": "generated",
+              "div": "Patient came for regular hemodialysis\n\nC/O Several episodes of vomiting\n\nC/O Mild swelling over legs"
+            }
+          },
+          {
+            "title": "Vitals",
+            "text": {
+              "status": "generated",
+              "div": "Temperature (F):99.5\nPulse Rate (permin):103\nBP(mmHg):160/90\nSpO2(%atRA):92\nRespiratory Rate(bpm):123:20"
+            }
+          },
+          {
+            "title": "General Examination",
+            "text": {
+              "status": "generated",
+              "div": "Patient conscious/oriented/aefebrile"
+            }
+          },
+          {
+            "title": "Diagnosis",
+            "text": {
+              "status": "generated",
+              "div": "CKD stage IV on MHD"
+            }
+          },
+          {
+            "title": "Treatment Advised",
+            "text": {
+              "status": "generated",
+              "div": "1.DIALYSIS CHARGES"
+            }
+          },
+          {
+            "title": "Treatment Completed",
+            "text": {
+              "status": "generated",
+              "div": "1.DIALYSIS CHARGES"
+            }
+          },
+          {
+            "title": "Treatment Notes",
+            "text": {
+              "status": "generated",
+              "div": "Patient came for dialysis, Dialysis on flow, No complaints"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "DocumentReference",
+        "id": "Test-1.pdf",
+        "status": "current",
+        "subject": {
+          "reference": "Patient/04368---224455--228855"
+        },
+        "content": [
+          {
+            "attachment": {
+              "contentType": "application/pdf",
+              "title": "Test 1.pdf",
+              "url": "urn:uuid:Test-1.pdf"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Practitioner",
+        "id": "Reg.No--0",
+        "name": [
+          {
+            "text": "Dr. M"
+          }
+        ]
+      }
+    },
+    {
+      "resource": {
+        "resourceType": "Organization",
+        "id": "83--Sethil-nagar--Karaikal---609-602.",
+        "name": "G L HOSPTIAL"
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+fhir_schema_path: fhir.schema.json
+fhir_schema_ref: ../fhir.schema.json
+nhcx_schema_paths: []
+
+classification:
+  system: |
+    You are a clinical document classifier. Output JSON only with no extra text.
+  prompt: |
+    Classify the input as one of: diagnostic_report, discharge_summary.
+    Return JSON only:
+    {"doc_type":"diagnostic_report|discharge_summary","confidence":0-1,"rationale":"short"}
+  endpoint: ${VLM_2_API_ENDPOINT}
+  api_key: ${VLM_2_API_KEY}
+  model: ${VLM_2_MODEL}
+  json_mode: true
+
+extraction:
+  system: |
+    You are a clinical document extractor. Output JSON only with no extra text.
+  endpoint: ${VLM_1_API_ENDPOINT}
+  api_key: ${VLM_1_API_KEY}
+  model: ${VLM_1_MODEL}
+  json_mode: true
+  chunk_chars: 2500
+  chunk_overlap: 200
+  max_observations_per_report: 40 # not using
+  prompts:
+    diagnostic_report: |
+      Extract diagnostic reports into JSON with this shape:
+      {
+        "reports": [
+          {
+            "patient": {"name":"","id":"","dob":"YYYY-MM-DD","gender":"male|female|other|unknown"},
+            "facility": {"name":"","id":""},
+            "practitioner": {"name":"","id":""},
+            "report": {"id":"","code":"","effectiveDateTime":"","issued":"","conclusion":""},
+            "observations": [
+              {"id":"","name":"","value":"","unit":"","referenceRange":"","interpretation":""}
+            ]
+          }
+        ]
+      }
+      Only output JSON.
+    discharge_summary: |
+      Extract a discharge summary into JSON with this shape:
+      {
+        "patient": {"name":"","id":"","dob":"YYYY-MM-DD","gender":"male|female|other|unknown"},
+        "facility": {"name":"","id":""},
+        "practitioner": {"name":"","id":""},
+        "summary": {
+          "id":"",
+          "date":"YYYY-MM-DD",
+          "title":"",
+          "sections":[{"title":"","text":""}]
+        }
+      }
+      Only output JSON.

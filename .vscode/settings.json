@@ -1,0 +1,11 @@
+{
+    "json.schemas": [
+        {
+            "fileMatch": [
+                "*.bundle.json",
+                "*.fhir.json"
+            ],
+            "url": "./fhir.schema.json"
+        }
+    ]
+}
